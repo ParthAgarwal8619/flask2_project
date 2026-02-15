@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="glass-card">
+    <h3 class="text-center mb-4">Users</h3>
+
+    <a href="/register" class="btn btn-primary mb-3">Add User</a>
+
+    {% if users %}
+        {% for user in users %}
+        <div class="d-flex justify-content-between align-items-center mb-2 p-2 bg-dark rounded">
+            <span>{{ user.username }}</span>
+
+            <div>
+                <a href="/update/{{ user.id }}" class="btn btn-warning btn-sm me-2">
+                    Update
+                </a>
+                <a href="/delete/{{ user.id }}" class="btn btn-danger btn-sm">
+                    Delete
+                </a>
+            </div>
+        </div>
+        {% endfor %}
+    {% else %}
+        <p>No users found</p>
+    {% endif %}
+
+</div>
+
+{% endblock %}

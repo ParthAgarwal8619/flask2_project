@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="glass-card">
+    <h3 class="text-center mb-4">Update User</h3>
+
+    <form method="post">
+        <input name="username"
+               value="{{ user.username }}"
+               class="form-control mb-3">
+
+        <button class="btn btn-primary w-100">
+            Update
+        </button>
+    </form>
+</div>
+
+{% endblock %}

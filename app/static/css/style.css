@@ -1,0 +1,107 @@
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1a1a2e, #16213e);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Smooth animated gradient */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0, 0, 0, 0.8) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Center container */
+.main-container {
+    min-height: 90vh;
+}
+
+/* Glass card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Headings */
+.glass-card h3 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Inputs */
+.form-control {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #ffffff;
+}
+
+.form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #00c6ff;
+    box-shadow: 0 0 10px #00c6ff;
+    color: #ffffff;
+}
+
+/* Neon Button */
+.btn-custom {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px #00c6ff;
+}
+.auth-btn {
+    background: #1f6feb;
+    color: white !important;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.auth-btn:hover {
+    background: #1558c0;
+    transform: translateY(-2px);
+}
+
+.auth-btn.active {
+    background: #0d3f91;
+    box-shadow: 0 0 10px #1f6feb;
+}
+
+
+/* List items */
+.list-group-item {
+    background: rgba(255,255,255,0.05);
+    border: none;
+    color: #fff;
+}
+
+.auth-btn { background:#1f6feb; color:white; padding:6px 15px; border-radius:6px; text-decoration:none; }
+.auth-btn:hover { background:#1558c0; }
+.auth-btn.active { background:#0d3f91; box-shadow:0 0 10px #1f6feb; }
+
+.main-container { min-height:90vh; }
